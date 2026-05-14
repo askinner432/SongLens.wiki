@@ -29,6 +29,9 @@ Core capabilities include:
 - track detail viewing
 - notes viewing
 - history viewing
+- Song filtering based on number of +/- number of days
+- Export to .CSV
+- Single song metadata snapshots in Text or JSON 
 - light and dark theme support
 
 ## Compatibility
