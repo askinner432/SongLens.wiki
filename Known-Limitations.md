@@ -10,13 +10,13 @@ SongLens is useful right now, but there are some intentional limits and some are
 
 ## File Compatibility
 
-- Older Studio One and Fender Studio versions may work, but are not fully validated for this release
-- Some unusual or malformed `.song` archives may show only partial data
+- Studio One 4 and up
+- Unusual or malformed `.song` archives may show only partial data
 
 ## Launch Integration
 
-- SongLens does not launch Studio One or Fender Studio directly from a `.song` file
-- Reliable version-aware launch behavior was not included in this release
+- SongLens includes launch integration for compatible installed versions of Studio One or Fender Studio directly from a `.song` file
+- Currently tested only with Studio One 7.x and Fender Studio Pro 8.x 
 
 ## Data Coverage
 
