@@ -6,4 +6,5 @@
 - [[05-Exports And Snapshots|Exports And Snapshots]]
 - [[06-Preferences And Themes|Preferences And Themes]]
 - [[07-Tips And Compatibility|Tips And Compatibility]]
+- [[08-Images|Images]]
 
