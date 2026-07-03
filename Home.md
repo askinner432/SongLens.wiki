@@ -1,48 +1,54 @@
-# SongLens Wiki
+# SongLens
 
-Welcome to the SongLens wiki.
+SongLens is a Windows desktop app for browsing Studio One `.song` files, inspecting metadata, reviewing tracks and mixer details, and exporting useful song information without opening every project in Studio One.
 
-SongLens is a Windows desktop app for browsing metadata from Studio One and Fender Studio `.song` files without opening each project inside the DAW.
-
-This wiki is intended to help users get started quickly, understand the main features, and troubleshoot common issues. It also includes a small amount of developer-facing information for anyone interested in how the project is structured.
+It is designed for composers, producers, and power users who want a fast way to search a song library and inspect what is inside a project at a glance.
 
 ## Start Here
 
-- [[Getting Started]]
-- [[Feature Tour]]
-- [[FAQ]]
-- [[Troubleshooting]]
-- [[Known Limitations]]
-- [[Privacy and Safety]]
-- [[For Developers]]
+- [Getting Started](Getting-Started)
+- [Browsing Folders And Songs](Browsing-Folders-And-Songs)
+- [Search And Filters](Search-And-Filters)
+- [Detail Tabs](Detail-Tabs)
+- [Exports And Snapshots](Exports-And-Snapshots)
+- [Preferences And Themes](Preferences-And-Themes)
+- [Tips And Compatibility](Tips-And-Compatibility)
 
 ## What SongLens Does
 
-SongLens is designed for fast local inspection of song libraries.
+- Browses a Studio One songs folder with a filtered folder tree
+- Reads `.song` files locally without requiring network access
+- Shows summary metadata such as title, artist, tempo, key, time signature, Studio Version, and file dates
+- Displays filtered raw attributes from `metainfo.xml`
+- Lists tracks, instruments, track notes, and groups
+- Shows mixer data in separate Main, Inserts, and Sends sections
+- Reads song notes from `notes.txt`
+- Opens the song History browser for saved history copies
+- Searches across song metadata, notes, and track details
+- Exports search results or library views to CSV
+- Creates musician-friendly song snapshots in Text or JSON
 
-Core capabilities include:
+## Main Window Overview
 
-- folder-based browsing for `.song` libraries
-- search across title, artist, tempo, key, year, comments, and notes
-- summary metadata display
-- raw `metainfo.xml` attribute viewing
-- track detail viewing
-- notes viewing
-- history viewing
-- Song filtering based on number of +/- number of days
-- Export to .CSV
-- Single song metadata snapshots in Text or JSON 
-- light and dark theme support
+SongLens is organized into three main areas:
 
-## Compatibility
+- Folder tree on the left
+- Song grid on the upper right
+- Detail tabs on the lower right
 
-- Primary supported target: `Windows 11 x64`
-- Windows 11 ARM may work through x64 emulation, but is not the primary validated target
-- Older Studio One / Fender Studio versions may work, but are not fully validated for this release
+The app also includes:
 
-## Important Notes
+- A top path and search area
+- Toolbar buttons for folder and browsing actions
+- A `Recently Viewed` drop-down above the song grid
+- Menus for export, filtering, preferences, and advanced features
 
-- SongLens runs locally
-- No network access is required
-- SongLens is intended as a browsing and inspection tool
-- SongLens does not currently launch Studio One or Fender Studio directly from a `.song` file
+## Common Tasks
+
+- Browse to a songs folder and inspect projects without opening Studio One
+- Search for songs by title, artist, tempo, key, notes, track names, and more
+- Review track instruments, groups, mixer inserts, mixer sends, and mixer main chains
+- Export the current view to CSV
+- Save a snapshot of a song in Text or JSON format
+
+
