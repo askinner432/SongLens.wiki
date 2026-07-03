@@ -1,7 +1,5 @@
 # Known Limitations
 
-SongLens is useful right now, but there are some intentional limits and some areas that are not fully validated.
-
 ## Platform
 
 - SongLens is currently a Windows desktop app
