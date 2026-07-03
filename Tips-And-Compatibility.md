@@ -10,9 +10,14 @@
 - After changing your song library outside SongLens, use `Rescan` to rebuild the visible folder tree
 - If the Fast Search text is no longer useful, clear it and search again from the start
 
-## Platform And Compatibility
+## Platform Compatibility
 
 - Supported target: Windows 11 x64
 - Packaged releases are published as self-contained `win-x64` builds
 - Studio One is not required to inspect `.song` files, but users do need access to a valid songs folder
+
+## File Compatibility
+
+- Studio One 4 and up
+- Unusual or malformed `.song` archives may show only partial data
 
