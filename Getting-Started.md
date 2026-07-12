@@ -11,7 +11,7 @@
 
 ## Opening Songs In Compatible Apps
 
-Use `File > Open in Recommended App` to launch the selected song in the app it was last saved with.
+Right-click a song and choose `Open in Recommended App` to launch it in the app it was last saved with.
 
 If an alternate compatible app is available, SongLens can also show `Open in Alternate App`.
 
@@ -29,4 +29,3 @@ Studio One `.song` files are zip archives. SongLens reads internal files such as
 - `notes.txt`
 
 These sources are used to assemble the Summary, Attributes, Tracks, Groups, Mixer, Notes, and search data.
-
