@@ -1,3 +1,4 @@
+
 # SongLens
 
 SongLens is a Windows desktop app for browsing Studio One `.song` files, inspecting metadata, reviewing tracks and mixer details, and exporting useful song information without opening every project in Studio One.
@@ -50,5 +51,4 @@ The app also includes:
 - Review track instruments, groups, mixer inserts, mixer sends, and mixer main chains
 - Export the current view to CSV
 - Save a snapshot of a song in Text or JSON format
-
 
