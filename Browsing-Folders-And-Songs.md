@@ -39,7 +39,7 @@ The song grid lists the songs for the selected folder, or the current search res
 
 ### Song Grid Columns
 
-Use `View > Song grid columns...` to choose which columns are shown in the song grid.
+Use the `Change Columns` button in the song-grid toolbar to choose which columns are shown in the song grid.
 
 ## Recently Viewed
 
@@ -51,4 +51,3 @@ Use `View > Song grid columns...` to choose which columns are shown in the song 
 - Avoids filling the list with automatic first-song selections from larger folders
 - Can add a song automatically when you intentionally open a folder that contains only one visible song
 - Tracks the specific song you click when a folder contains multiple songs
-
